@@ -1,1 +1,0 @@
-Temporary placeholder so the About editor can be opened; deleted after setting About.
